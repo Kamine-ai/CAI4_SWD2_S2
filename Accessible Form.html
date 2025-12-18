@@ -1,0 +1,27 @@
+<form style="max-width:400px; font-family:Arial;">
+<fieldset>
+<legend>Contact Us</legend>
+
+
+<label for="email">Email</label>
+<input id="email" type="email" required
+pattern="[^@\s]+@[^@\s]+\.[^@\s]+"
+aria-describedby="emailHelp" aria-invalid="false">
+<small id="emailHelp">Enter a valid email</small>
+
+
+<label for="phone">Phone</label>
+<input id="phone" type="tel" required pattern="[0-9]{11}">
+
+
+<label for="date">Date</label>
+<input id="date" type="date" required>
+
+
+<label for="msg">Message</label>
+<textarea id="msg" required></textarea>
+
+
+<button type="submit">Send</button>
+</fieldset>
+</form>
